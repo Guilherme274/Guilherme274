@@ -31,9 +31,6 @@
       <a href="https://www.instagram.com/guilhermetnwm/" target="_blank">
        <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
       </a>
-     <a href="https://wa.me/5513974194059" target="_blank">
-       <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
-      </a>
    </div>
    
   <picture align="center">
